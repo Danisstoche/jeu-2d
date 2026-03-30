@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./947689.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./947689.png">
+    <link  rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./jeu2d.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <title></title>
+</head>
+    <section class="fond">
+        <div id="barre-infos">
+            <div class="vie-infos">
+                <div>votre vie :</div>
+                <div id="vie-display">Vie : 3</div></div>
+            <div id="vague-display">Vague : 1</div>
+        </div>     
+        <div class="etoiles" id="conteneur-etoiles">
+        </div>
+        <div id="notif-vague" style="pointer-events: none;"></div>
+        <div class="perso-principale">
+            <img src="./vesseau.png" class="vaisseau-img">
+            </div>
+            
+        </div>
+        
+
+       
+    </section>
+    <section class="Menu-principal">
+        <div id="infos-joueur">
+        <p>Pilote : <span id="affichage-pseudo">...</span></p>
+        <p>Record : <span id="affichage-record">0</span> pts</p>
+        </div>
+        <h1 id="play-btn">jouer</h1>
+        <h1 class="classement-btn">voir classement</h1>
+    </section>
+    <section class="Menu-pose">
+        <h1>reprendre </h1>
+        <h1 id="backMenu-button">revenir au menu principal</h1>
+    </section>
+    <section class="Menu-GameOver">
+        <p>GAME OVER</p>
+        <h1 id="restart-button">refaire une partie </h1>
+        <h1 id="backMenu-button">revenir au menu principal</h1>
+    </section>
+    <div id="ecran-connexion">
+    <h2>Bienvenue Pilote</h2>
+    <p>Quel est votre nom ?</p>
+    <input type="text" id="input-pseudo" placeholder="Ex: Luffy">
+    <button id="btn-lancer-jeu" >Lancer le jeu</button>
+    </div>
+    <div id="ecran-chargement">
+    <i class="fas fa-spinner fa-spin"></i>
+    <p>chargement</p>
+    </div>
+    <div id="classement-affichage">
+    <h1 id="btn-fermer">Fermer</h1>
+    <ul id="liste-scores"></ul>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./jeu2d.js"></script>
+    
+</body>
+</html>
